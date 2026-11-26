@@ -1,0 +1,13 @@
+Remote Access Policy
+
+Employees working remotely must use the corporate VPN when
+accessing protected internal systems.
+
+If the VPN connection fails, users should first verify their
+internet connection.
+
+The approved VPN client must be used.
+
+If authentication repeatedly fails, the user should verify that
+their corporate credentials are current before contacting the
+Service Desk.

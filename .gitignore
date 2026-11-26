@@ -5,5 +5,3 @@ __pycache__/
 .pytest_cache/
 mlflow.db
 mlartifacts/
-data/index/
-data/feedback/

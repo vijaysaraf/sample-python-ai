@@ -1,0 +1,13 @@
+Incident Escalation Policy
+
+Critical incidents affecting multiple users must be escalated
+immediately to the incident management team.
+
+High-priority incidents should be assigned to the appropriate
+support team.
+
+Issues affecting a single user without significant business
+impact normally follow the standard support process.
+
+Security-related incidents must be escalated to the security
+operations team.
